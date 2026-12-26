@@ -1,0 +1,238 @@
+:root{color-scheme:dark;--ink:#f7f9ff;--muted:#c7dbed;--navy:#07182c;--base:#031020;--gold:#ffe43e;--blue:#4bbdff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--base);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.5}
+a{color:var(--gold);text-underline-offset:.2em}
+a:hover{color:white}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.skip{position:absolute;z-index:10;top:8px;left:12px;transform:translateY(-160%);background:var(--gold);color:var(--base);padding:12px}
+.skip:focus{transform:none}
+main{max-width:1536px;margin:auto;padding:0}
+.artwork{position:relative;max-width:100%;margin:0 auto;width:fit-content}
+.artwork img{display:block;max-width:100%;height:auto}
+.hotspot{display:block;position:absolute;border-radius:8px;text-decoration:none}
+.hotspot:hover,.hotspot:focus-visible{outline:3px solid white;outline-offset:-3px;background:#ffffff16;box-shadow:inset 0 0 0 5px #0c72c2}
+
+@media(max-width:600px){
+
+ .hotspot{border-radius:4px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Keep the new homepage graphic intact, with the common menu below it. */
+.home-page{background:#2b3e50}
+.home-page main{max-width:1363px;padding-bottom:0}
+
+/* Corrected program list, positioned over the original list in the home graphic. */
+.home-page .artwork{width:100%;container-type:inline-size}
+.homepage-programs{
+ position:absolute;left:53.925165%;top:57.008299%;width:24.064563%;height:9.004149%;
+ color:#2c3e50;background:#fff;overflow:hidden;
+ font:normal 1.173881cqw/1.6 Arial,Helvetica,sans-serif;
+ padding:.220103cqw 0 0 0
+}
+.homepage-programs ul{margin:0;padding:0 0 0 2.238445cqw;list-style:disc}
+.homepage-programs li{margin:0;padding:0}
+
+/* The new headline and supplied illustration match the captured homepage. */
+.homepage-tech-heading{
+ position:absolute;left:22.743947%;top:70.041494%;width:54.585473%;height:1.784232%;
+ background:#fff;color:#195e75;overflow:hidden;
+ font:700 1.760822cqw/1.6 Arial,Helvetica,sans-serif;
+ padding-left:.256787cqw;white-space:nowrap;
+ display:flex;align-items:center;justify-content:space-between;gap:.8cqw
+}
+.homepage-heading-button{
+ flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+ background:#195e75;color:#fff;border-radius:.45cqw;padding:.48cqw 1.1cqw;
+ font:700 1.173881cqw/1.35 Arial,Helvetica,sans-serif;text-decoration:none;
+ margin-right:.1cqw
+}
+.homepage-heading-button:hover,.homepage-heading-button:focus-visible{background:#12495c;color:#fff}
+.homepage-heading-button:focus-visible{outline:2px solid #126485;outline-offset:2px}
+/* Replace only the content below the tech support heading of the captured homepage. */
+.homepage-tech-layout{
+ position:absolute;left:22.743947%;top:72.240664%;width:54.585473%;height:8.962656%;
+ background:#fff;color:#2c3e50;display:grid;grid-template-columns:26% 46% 28%;
+ align-items:center;justify-items:center;padding:.25cqw;
+ gap:0;font:normal 1.173881cqw/1.5 Arial,Helvetica,sans-serif
+}
+.homepage-tech-graphic,.homepage-quality-graphic{
+ display:block;background:#fff;line-height:0;border-radius:.3cqw;
+ max-width:100%;text-decoration:none
+}
+.homepage-tech-graphic{width:96%}
+.homepage-quality-graphic{width:100%}
+.homepage-tech-graphic img,.homepage-quality-graphic img{width:100%;height:auto;display:block}
+.homepage-tech-graphic:hover,.homepage-tech-graphic:focus-visible,.homepage-quality-graphic:hover,.homepage-quality-graphic:focus-visible{
+ outline:3px solid #195e75;outline-offset:2px
+}
+.homepage-tech-copy{
+ min-width:0;width:100%;padding:0 .75cqw;display:flex;flex-direction:column;gap:1.05cqw;
+ align-items:center;text-align:center
+}
+.homepage-tech-copy p{margin:0;font-size:1.173881cqw;line-height:1.45}
+.homepage-tech-phone{color:#2c3e50;text-decoration:none;white-space:nowrap}
+.homepage-tech-phone:hover,.homepage-tech-phone:focus-visible{color:#195e75;text-decoration:underline}
+.homepage-tech-button{
+ display:inline-flex;align-items:center;justify-content:center;width:100%;
+ background:#195e75;color:#fff;border-radius:.45cqw;
+ padding:.85cqw .45cqw;font-weight:700;line-height:1.35;
+ text-align:center;text-decoration:none;white-space:nowrap;
+ font-size:1.173881cqw
+}
+.homepage-tech-button:hover,.homepage-tech-button:focus-visible{background:#12495c;color:#fff}
+
+
+/* Replace the former embedded navigation while preserving the surrounding graphic. */
+.services-artwork{width:100%;max-width:1536px;container-type:inline-size}
+.services-artwork>img{width:100%}
+.services-cost-banner{
+  position:absolute;left:46.55%;top:0;width:53.45%;height:5.46875%;
+  display:grid;place-items:center;padding:0 .8cqw 0 1.65cqw;
+  background:linear-gradient(180deg,#040811,#071321);
+  clip-path:polygon(0 0,100% 0,100% 100%,2.4% 100%);
+  border-bottom:.12cqw solid #2589d0;
+  color:#fff;text-align:center;white-space:nowrap;
+  font:900 italic 1.57cqw/1.1 Arial,Helvetica,sans-serif;
+  letter-spacing:-.025em;text-shadow:0 .08cqw .12cqw #000;
+}
+.services-cost-banner strong{color:var(--gold)}
+
+
+/* Split the original homepage artwork at the gap between Tech Support and Contact Us.
+   Preserve all proportional hotspots and insert the linked Step 1 graphic between the two sections. */
+.homepage-top-clip,.homepage-bottom-clip{
+ position:relative;overflow:clip;width:100%;background:#f5f9fa
+}
+.home-page main{container-type:inline-size}
+.homepage-top-clip{height:145.414527cqw}
+.homepage-bottom-clip{height:31.401321cqw}
+.homepage-bottom-clip .artwork{
+ position:absolute;left:0;top:0;transform:translateY(-82.240664%)
+}
+.homepage-step-section{
+ background:#f5f9fa;padding:.88% 0
+}
+.homepage-step-link{
+ display:block;width:58.84%;margin:0 auto;padding:2.35%;background:#fff;
+ border-radius:.65vw;box-shadow:0 2px 5px #0000000d;text-decoration:none
+}
+.homepage-step-link img{display:block;width:100%;height:auto;border-radius:.3vw}
+.homepage-step-link:hover,.homepage-step-link:focus-visible{
+ outline:3px solid #195e75;outline-offset:-3px
+}
+
+
+/* Match the 1248px Free Tech Support artwork width, including on smaller screens. */
+.support-step-link{
+ display:block;width:min(1248px,100%);margin:18px auto 0;
+ line-height:0;text-decoration:none;border-radius:6px
+}
+.support-step-link img{display:block;width:100%;height:auto;border-radius:6px}
+.support-step-link:hover,.support-step-link:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* Contact Us email chooser: keep the original artwork unchanged. */
+.contact-email-chooser{
+  box-sizing:border-box;width:min(440px,calc(100% - 32px));max-height:calc(100% - 32px);
+  overflow:auto;margin:auto;padding:24px;border:1px solid #adc5cf;border-radius:14px;
+  color-scheme:light;color:#2c3e50;background:white;box-shadow:0 16px 56px #0006;
+  font-size:18px;line-height:1.4
+}
+.contact-email-chooser::backdrop{background:#07182cb8}
+.contact-email-chooser h2{margin:0 0 12px;font-size:25px;color:#195e75;line-height:1.2}
+.contact-email-chooser p{margin:0 0 20px;overflow-wrap:anywhere}
+.email-options{display:grid;gap:10px}
+.email-options a{
+  display:flex;align-items:center;justify-content:center;min-height:48px;
+  padding:10px 14px;border-radius:7px;background:#195e75;color:white;
+  font-size:18px;font-weight:700;text-align:center;text-decoration:none
+}
+.email-options a:hover{background:#12495c}
+.contact-email-chooser form{margin:18px 0 0}
+.contact-email-chooser button{
+  display:block;width:100%;min-height:46px;cursor:pointer;
+  border:1px solid #c2d0d6;border-radius:7px;background:#fff;color:#195e75;
+  font:700 17px Arial,Helvetica,sans-serif
+}
+.contact-email-chooser button:hover{background:#eaf3f6}
+.contact-email-chooser a:focus-visible,.contact-email-chooser button:focus-visible{
+  outline:3px solid #195e75;outline-offset:3px
+}
+
+.contact-email-chooser .email-help{
+  font-size:16px;color:#425a69;margin:16px 0 10px
+}
+.contact-email-chooser #contact-email-address{user-select:text;-webkit-user-select:text}
+.contact-email-chooser .email-copy-status{font-size:16px;margin:8px 0 0;color:#195e75}
+.contact-email-chooser .email-copy-status:empty{margin:0}
+
+/* Matching artwork-width header and footer menus. No image or hotspot geometry changes. */
+:is(.top-nav,.bottom-nav){
+  width:min(100%,var(--nav-width,1536px));margin:0 auto;
+  display:grid;grid-template-columns:.65fr 1fr 1fr 1.15fr 1.45fr 1.4fr 1.25fr;
+  gap:4px;padding:9px 12px;
+  background:linear-gradient(180deg,#162f49 0%,#07182c 100%);
+  border-bottom:2px solid #2b80b6;
+  box-shadow:inset 0 1px 0 #ffffff18;
+}
+:is(.top-nav,.bottom-nav) a{
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  min-width:0;min-height:48px;padding:8px 7px;
+  border:1px solid transparent;border-radius:7px;
+  font-size:16px;font-weight:700;line-height:1.25;
+  color:#f4f8fd;text-decoration:none;
+  transition:background-color .15s,color .15s,border-color .15s;
+}
+:is(.top-nav,.bottom-nav) a:hover{
+  background:#244766;border-color:#42678a;color:#fff;
+}
+:is(.top-nav,.bottom-nav) a[aria-current="page"]{
+  color:var(--gold);background:#25415d;border-color:#496e8c;
+  box-shadow:inset 0 -2px 0 var(--gold);
+}
+:is(.top-nav,.bottom-nav) a:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+@media(max-width:900px){
+  :is(.top-nav,.bottom-nav){grid-template-columns:repeat(4,minmax(0,1fr))}
+  :is(.top-nav,.bottom-nav) a:last-child{grid-column:span 2}
+}
+@media(max-width:560px){
+  :is(.top-nav,.bottom-nav){grid-template-columns:repeat(2,minmax(0,1fr));padding:8px;gap:3px}
+}
+@media(prefers-reduced-motion:reduce){:is(.top-nav,.bottom-nav) a{transition:none}}
+
+/* Mirror the accent at the upper edge of the footer menu. */
+.bottom-nav{border-bottom:0;border-top:2px solid #2b80b6}
+
+
+/* Footer contact information shares the navigation and artwork width. */
+.contact-footer{
+  width:min(100%,var(--nav-width,1536px));margin:0 auto;
+  padding:20px clamp(14px,3vw,36px) 25px;
+  color:#f4f8fd;background:linear-gradient(180deg,#07182c,#152f48);
+  text-align:center;border-top:1px solid #ffffff17;
+}
+.contact-footer .contact-statement{
+  font-size:clamp(18px,2.15vw,24px);font-weight:700;line-height:1.35;
+  margin:0 0 15px
+}
+.contact-statement a{color:var(--gold);text-decoration:none}
+.contact-statement a:hover{text-decoration:underline}
+.footer-contact-row{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  font-size:clamp(17px,1.7vw,21px);line-height:1.5;font-weight:700;
+}
+.footer-phones{
+  display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,28px);
+  flex-wrap:wrap;text-align:center
+}
+.phone-or{color:#c7dbed;white-space:nowrap}
+.footer-phones a{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.footer-contact-row a{color:#f4f8fd;text-decoration:none;padding:8px 0;min-height:44px}
+.footer-contact-row a:hover,.footer-contact-row a:focus-visible{color:var(--gold);text-decoration:underline}
+.footer-email{overflow-wrap:anywhere}
+@media(max-width:600px){
+  .footer-contact-row{gap:4px}
+  .footer-phones{gap:0;flex-direction:column}
+  .contact-footer .contact-statement{margin-bottom:10px}
+}
