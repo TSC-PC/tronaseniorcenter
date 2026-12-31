@@ -22,7 +22,12 @@
 <main id="main">
   <div class="artwork">
     <img src="images/donations-referrals-v29.png" alt="Satisfied? Please consider a charitable donation to the Trona Senior Center. If you can’t afford to donate then all we ask is that you give us 5 referrals! Your support makes a difference." width="1536" height="1024">
-    <a class="hotspot" style="left:44%;top:0;width:56%;height:25.5%;cursor:pointer" href="#customer-feedback" id="satisfied-link" aria-haspopup="dialog" aria-label="Satisfied? Leave feedback or read customer reviews" title="Leave feedback or read reviews"></a>
+    <a class="hotspot" style="left:44%;top:0;width:56%;height:25.5%;cursor:pointer" href="#customer-feedback" id="satisfied-link" aria-haspopup="dialog" aria-label="Satisfied? Leave feedback or read customer reviews" title="Leave feedback or read reviews">
+      <svg aria-hidden="true" viewBox="352 0 448 147" style="position:absolute;top:0;left:0;width:100%;overflow:visible">
+        <path id="underline" d="M420 146 Q611 91 749 119" fill="none" stroke="#ffe82a" stroke-width="19" stroke-linecap="round"/>
+        <text fill="#081833" font-family="Arial,sans-serif" font-size="17" font-weight="900" dy="5" textLength="320" lengthAdjust="spacingAndGlyphs"><textPath href="#underline" startOffset="5">click here to write / read reviews</textPath></text>
+      </svg>
+    </a>
     <a class="hotspot" style="left:47.59115%;top:25.58594%;width:51.75781%;height:30.17578%" href="tel:+17603725889" aria-label="Ask the Senior Center about making a donation" title="Ask the Senior Center about making a donation"></a>
 <a class="hotspot" style="left:31%;top:57.71484%;width:68.28385%;height:31.15234%" href="tel:+17603828683" aria-label="Call the program coordinator about referrals" title="Call the program coordinator about referrals"></a>
 
@@ -58,10 +63,10 @@
 </dialog>
 <script src="email-chooser.js"></script>
 <style>
-#customer-feedback{width:min(520px,92vw);max-width:none;max-height:90dvh;padding:0;border:0;border-radius:18px;background:white;box-shadow:0 15px 70px #0007;margin:auto}
+#customer-feedback{width:min(620px,96vw);max-width:none;max-height:95dvh;padding:0;border:0;border-radius:18px;background:white;box-shadow:0 15px 70px #0007;margin:auto}
 #customer-feedback::backdrop{background:#1119}
-#customer-feedback iframe{display:block;width:100%;height:min(calc(52.58vw + 88px),386px,calc(90dvh - 46px));border:0}
-#customer-feedback.detail iframe{height:min(710px,calc(90dvh - 46px))}
+#customer-feedback iframe{display:block;width:100%;height:min(calc(54.86vw + 88px),443px,calc(95dvh - 46px));border:0}
+#customer-feedback.detail iframe{height:min(830px,calc(95dvh - 46px))}
 #customer-feedback div{display:flex;align-items:center;justify-content:space-between;height:46px;background:#111}
 #customer-feedback button{color:white;background:transparent;border:0;cursor:pointer;font: bold 18px Arial;padding:0 14px;height:44px}
 #customer-feedback #feedback-close{font-size:30px}
