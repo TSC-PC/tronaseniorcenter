@@ -170,7 +170,7 @@ main{max-width:1536px;margin:auto;padding:0}
 /* Matching artwork-width header and footer menus. No image or hotspot geometry changes. */
 :is(.top-nav,.bottom-nav){
   width:min(100%,var(--nav-width,1536px));margin:0 auto;
-  display:grid;grid-template-columns:.65fr 1fr 1fr 1.15fr 1.45fr 1.4fr 1.25fr;
+  display:grid;grid-template-columns:.65fr 1fr 1fr 1.15fr 1.45fr 1.4fr 1.25fr 1.25fr;
   gap:4px;padding:9px 12px;
   background:linear-gradient(180deg,#162f49 0%,#07182c 100%);
   border-bottom:2px solid #2b80b6;
@@ -194,7 +194,6 @@ main{max-width:1536px;margin:auto;padding:0}
 :is(.top-nav,.bottom-nav) a:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
 @media(max-width:900px){
   :is(.top-nav,.bottom-nav){grid-template-columns:repeat(4,minmax(0,1fr))}
-  :is(.top-nav,.bottom-nav) a:last-child{grid-column:span 2}
 }
 @media(max-width:560px){
   :is(.top-nav,.bottom-nav){grid-template-columns:repeat(2,minmax(0,1fr));padding:8px;gap:3px}
@@ -236,3 +235,7 @@ main{max-width:1536px;margin:auto;padding:0}
   .footer-phones{gap:0;flex-direction:column}
   .contact-footer .contact-statement{margin-bottom:10px}
 }
+.review-banner{display:block;width:100%;height:auto}
+.review-frame{display:block;border:0;width:min(100%,820px);height:clamp(620px,85dvh,900px);margin:0 auto;background:white}
+.review-link span{display:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;max-width:98%;background:#07182c;color:white;border:2px solid gold;border-radius:8px;padding:.4em;text-align:center;font:bold clamp(14px,2vw,24px) Arial}
+.review-link:is(:hover,:focus-visible) span{display:block}
